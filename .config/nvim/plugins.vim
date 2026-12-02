@@ -48,7 +48,7 @@ call plug#begin()
   Plug 'mbbill/undotree'
 
   " A scrollbar
-  Plug 'petertriho/nvim-scrollbar'
+  Plug 'petertriho/nvim-scrollbar', { 'branch': 'v1' }
   Plug 'kevinhwang91/nvim-hlslens'
 
 call plug#end()
